@@ -935,6 +935,11 @@ $("#vAddress").textContent = CONFIG.address; $("#vHours").textContent = CONFIG.h
     var a = document.createElement("a"); a.href = "https://wa.me/" + x[1]; a.target = "_blank"; a.rel = "noopener"; a.textContent = x[0]; vc.appendChild(a);
   });
 })();
+(function () {
+  var vc = $("#vContact"), ig = document.createElement("a");
+  ig.href = "https://www.instagram.com/clarkes_goodness"; ig.target = "_blank"; ig.rel = "noopener"; ig.textContent = "@clarkes_goodness";
+  vc.appendChild(document.createElement("br")); vc.appendChild(document.createTextNode("Instagram: ")); vc.appendChild(ig);
+})();
 if (CONFIG.email) { var vc = $("#vContact"), ea = document.createElement("a"); ea.href = "mailto:" + CONFIG.email; ea.textContent = CONFIG.email; vc.appendChild(document.createElement("br")); vc.appendChild(document.createTextNode("Complaints and enquiries: ")); vc.appendChild(ea); }
 $("#yr").textContent = new Date().getFullYear();
 syncBar();
